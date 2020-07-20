@@ -12,7 +12,7 @@ These scripts are in the `faeAuditor/faeData` directory:
 | audit-one-group-urls-to-csv.py | none | none | not sure |
 | populate_websites_from_csv.py | JSON formatting files with grouping information | CSV formated file with URL info | Populates Auditor database with urls with up to two grouping labels |
 
-## Populating faeAuditor Database
+## Populating faeAuditor Database with URL and Group Information
 
 The `populate_websites_from_csv.py` python script is used to create, update and add URLs to a set of URLs for an Audit.  The first file is a JSON file that contains information about the Audit and any grouping information used to associate a URL with up to two levels of grouping and sub grouping.  The levels of grouping are hierarchical, so a high level group can have sub-groups (e.g. Universities with colleges as a sub group).
 
