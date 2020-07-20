@@ -222,7 +222,7 @@ python populate_websites_from_csv.py file1.json file2.csv
 CSV Column descriptions:
 
 ```
-"[depth]","[max pages]","[wait time]","[Title]","[url]","[group 1 id]","[group 2 id]","[group 3 id]"
+"[depth]","[max pages]","[wait time]","[Title]","[url]","[id1]","[id2]","[id3]"
 ```
 
 | Column | Required | Description |
@@ -232,9 +232,9 @@ CSV Column descriptions:
 | wait time | yes | Maximum time to wait for a web page to respond, if blank use default values defined for the audit |
 | Title | Yes | A human readible title for the website |
 | url | Yes | The starting URL to start spidering the website |
-| group 1 id | Optional | group id for top level group |
-| group 2 id | Optional | group id for top level sub-group |
-| group 3 id | Optional | group id for identifying websites with the same top level and sub-level ids |
+| id1 | Optional | group id for top level group |
+| id2 | Optional | group id for top level sub-group |
+| id3 | Optional | group id for identifying websites with the same top level and sub-level ids |
 
 
 
