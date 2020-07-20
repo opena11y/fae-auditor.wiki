@@ -9,8 +9,8 @@ These scripts are in the `faeAuditor/faeData` directory:
 | test_urllib.py   | none | none | none | not sure |
 | audit-conferences-to-csv.py | none | none | none | not sure |
 | audit-one-group-urls-to-csv.py | none | none | none | not sure |
-| create_csv_from_urls.py | Text file with one URL on each line, with optional grouping ids | none | CSV file or URLs | Converts a text file of URL to the CSV format for populating the faeAuditor database  |
-| populate_websites_from_csv.py | JSON formatting files with grouping information | CSV formated file with URL info | none | Populates Auditor database with urls with up to two grouping labels |
+| create_csv_from_urls.py | Text file with one URL on each line, with optional grouping ids | none | CSV file of URLs | Converts a text file of URL to the CSV format for populating the faeAuditor database  |
+| populate_websites_from_csv.py | JSON formatting files with grouping information | CSV formated file with URL info | updated database | Populates Auditor database with urls with up to two grouping labels |
 
 ## Populating faeAuditor Database with URL and Group Information
 
