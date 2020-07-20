@@ -4,7 +4,7 @@ These scripts are in the `faeAuditor/faeData` directory:
 
 | Python Script  | Param 1 | Param 2 | Output | Description  |  
 |---|---|---|---|---|
-| adjust-audit-websites.py | none | none | none | not sure |
+| adjust-audit-websites.py | audit ID | none | updated audit information | Changes http to https for websites with low number of pages found |
 | audit-urls-to-csv.py | none | none | none | not sure |
 | test_urllib.py   | none | none | none | not sure |
 | audit-conferences-to-csv.py | none | none | none | not sure |
