@@ -2,7 +2,7 @@
 
 These scripts are in the `faeAuditor/faeData` directory:
 
-| Python Script  | param 1 | param 2| Description  |  
+| Python Script  | param 1 | param 2 | Description  |  
 |---|---|---|---|---|
 | adjust-audit-websites.py | | | not sure |
 | audit-urls-to-csv.py |  | | not sure |
