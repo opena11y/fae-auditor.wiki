@@ -1,5 +1,7 @@
 ## Python Scripts for creating groups of URLs
 
+These scripts are in the `faeAuditor/faeData` directory:
+
 | Python Script  | Description  |  
 |---|---|
 | adjust-audit-websites.py | not sure |
