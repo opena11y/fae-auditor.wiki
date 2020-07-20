@@ -217,4 +217,32 @@ python populate_websites_from_csv.py file1.json file2.csv
 }
 ```
 
+### CSV file of URLs format
+
+CSV Column descriptions:
+
+```
+"[depth]","[max pages]","[wait time]","[Title]","[url]","[group 1 id]","[group 2 id]","[group 3 id]"
+```
+
+| Column | Required | Description |
+|---|---|---|
+| depth | Yes | Depth of spidering of website , if blank use default values defined for the audit |
+| max pages | Yes | Maximum number of pages to include in audit, if blank use default values defined for the audit |
+| wait time | yes | Maximum time to wait for a web page to respond, if blank use default values defined for the audit |
+| Title | Yes | A human readible title for the website |
+| url | Yes | The starting URL to start spidering the website |
+| group 1 id | Optional | group id for top level group |
+| group 2 id | Optional | group id for top level sub-group |
+| group 3 id | Optional | group id for identifying websites with the same top level and sub-level ids |
+
+
+
+Sample CSV data:
+```
+"","","","Boston College: Admissions","http://www.bc.edu/bc-web/admission.html","acc","bc","admissions"
+"","","","Boston College: Business","http://www.bc.edu/bc-web/schools/caroll-school.html","acc","bc","business"
+"","","","Boston College: Education","http://www.bc.edu/schools/lsoe/","acc","bc","education"
+```
+
 
