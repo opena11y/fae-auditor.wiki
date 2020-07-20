@@ -17,7 +17,7 @@ These scripts are in the `faeAuditor/faeData` directory:
 The `populate_websites_from_csv.py` python script is used to create, update and add URLs to a set of URLs for an Audit.  The first file is a JSON file that contains information about the Audit and any grouping information used to associate a URL with up to two levels of grouping and sub grouping.  The levels of grouping are hierarchical, so a high level group can have sub-groups (e.g. Universities with colleges as a sub group).
 
 
-## JSON Format Example: No Grouping
+### JSON Format Example: No Grouping
 
 ```
 { "title"        : "Penn State University",
@@ -30,7 +30,7 @@ The `populate_websites_from_csv.py` python script is used to create, update and 
 }
 ```
 
-## JSON Format Example: 1 level of Grouping
+### JSON Format Example: 1 level of Grouping
 
 ```
 {
@@ -86,5 +86,130 @@ The `populate_websites_from_csv.py` python script is used to create, update and 
   ]
 }
 ```   
+
+### JSON Format Example: 2 levels of Grouping
+
+```
+{ "title"        : "2018 Basketball Conferences II",
+  "audit_slug"   : "2018-bb-conf-2",
+  "depth"        : 2,
+  "ruleset_id"   : "ARIA_STRICT",
+  "wait_time"    : 90000,
+  "max_pages"    : 200,
+  "groups"       : [
+  {
+    "id"           : "conference",
+    "title"        : "Conference",
+    "title_plural" : "Conferences",
+    "members" : [
+       {
+        "slug" : "acc",
+        "title": "Atlantic Coast",
+        "abbrev": "ACC"
+       },
+       {
+        "slug" : "atlantic10",
+        "title": "Atlantic 10",
+        "abbrev": "Atl10"
+       },
+       {
+        "slug" : "big10",
+        "title": "Big Ten",
+        "abbrev": "Big10"
+       },
+       {
+        "slug" : "big12",
+        "title": "Big 12",
+        "abbrev": "Big12"
+       },
+       {
+        "slug" : "bigwest",
+        "title": "Big West",
+        "abbrev": "BigWest"
+       },
+       {
+        "slug" : "bigeast",
+        "title": "Big East",
+        "abbrev": "BigEast"
+       },
+       {
+        "slug" : "conferenceusa",
+        "title": "Conference USA",
+        "abbrev": "ConfUSA"
+       },
+       {
+        "slug" : "ivy",
+        "title": "Ivy League",
+        "abbrev": "IVY"
+       },
+       {
+        "slug" : "midamerican",
+        "title": "Midamerican",
+        "abbrev": "Midamerican"
+       },
+       {
+        "slug" : "missourivalley",
+        "title": "Missouri Valley",
+        "abbrev": "MoValley"
+       },
+       {
+        "slug" : "noconference",
+        "title": "No Conference",
+        "abbrev": "Noconference"
+       },
+       {
+        "slug" : "pac12",
+        "title": "Pacific 12",
+        "abbrev": "Pac12"
+       },
+       {
+        "slug" : "sec",
+        "title": "Southeast",
+        "abbrev": "SEC"
+       },
+       {
+        "slug" : "wac",
+        "title": "Western Athletic",
+        "abbrev": "WAC"
+       }
+    ]
+  },
+  {
+    "id"           : "university",
+    "title"        : "University",
+    "title_plural" : "Universities",
+    "members" : [
+       {
+        "group": "acc",
+        "slug": "bc",
+        "title": "Boston College",
+        "abbrev": "BC"
+       },
+       {
+        "group": "acc",
+        "slug": "clemson",
+        "title": "Clemson",
+        "abbrev": "Clemson"
+       },
+       {
+        "group": "acc",
+        "slug": "duke",
+        "title": "Duke",
+        "abbrev": "Duke"
+       }
+
+       ........
+
+       {
+        "group": "wac",
+        "slug": "grand_canyon",
+        "title": "Grand Canyon",
+        "abbrev": "Grand Canyon"
+       }
+    ]
+  }
+  ]
+}
+```
 
 
